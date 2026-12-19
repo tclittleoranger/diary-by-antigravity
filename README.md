@@ -1,2 +1,4 @@
-# diary-by-claude
-another version created by claude
+# diary-by-antigravity
+
+another version created by antigravity
+
